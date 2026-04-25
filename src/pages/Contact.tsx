@@ -42,9 +42,9 @@ const Contact = () => {
             </p>
             <div className="space-y-7">
               {[
-                { Icon: MessageCircle, t: "WhatsApp", v: "+91 98765 43210", h: "https://wa.me/919876543210" },
+                { Icon: MessageCircle, t: "WhatsApp", v: "+91 9937448585", h: "https://wa.me/919937448585" },
                 { Icon: Mail, t: "Email", v: "namaste@chitrasutra.in", h: "mailto:namaste@chitrasutra.in" },
-                { Icon: MapPin, t: "Studio Address", v: "Raghurajpur Heritage Village, Puri, Odisha 752002" },
+                { Icon: MapPin, t: "Studio Address", v: "3B, PLOT-617, GURUKUL ROAD, near DREAM INDIA SCHOOL, K8 Kalinga Nagar, Kalinganagar, Bhubaneswar, Odisha 751003" },
                 { Icon: Clock, t: "Hours", v: "Monday to Saturday, 9am – 7pm IST" },
               ].map(({ Icon, t, v, h }) => (
                 <div key={t} className="flex gap-5 items-start pb-7 border-b border-gold/20">
@@ -64,8 +64,8 @@ const Contact = () => {
               <div className="absolute inset-0 pattachitra-pattern opacity-30" />
               <div className="relative text-center">
                 <MapPin className="w-10 h-10 text-maroon mx-auto" />
-                <p className="font-display text-[22px] text-charcoal mt-3">Raghurajpur, Puri</p>
-                <p className="micro-label mt-1">Heritage Village · Odisha, India</p>
+                <p className="font-display text-[22px] text-charcoal mt-3">Kalinganagar, Bhubaneswar</p>
+                <p className="micro-label mt-1">Odisha 751003, India</p>
               </div>
             </div>
           </Reveal>

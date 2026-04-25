@@ -40,7 +40,7 @@ export const Navbar = () => {
         <Link to="/" className="flex items-center gap-3 group">
           <PattachitraEye className="w-9 h-7 transition-transform duration-500 group-hover:scale-110" />
           <div className="leading-none">
-            <div className="font-display text-2xl tracking-wide text-charcoal">CHITRASUTRA</div>
+            <div className="font-display text-2xl tracking-wide text-charcoal">Odisha India Craft(OIC)</div>
             <div className="micro-label text-[9px] mt-0.5">Est. Puri, Odisha</div>
           </div>
         </Link>
@@ -106,7 +106,7 @@ export const Navbar = () => {
           )}
         >
           <div className="flex justify-between items-center p-6 border-b border-gold/20">
-            <span className="font-display text-xl text-maroon">Chitrasutra</span>
+            <span className="font-display text-xl text-maroon">Odisha India Craft(OIC)</span>
             <button onClick={() => setOpen(false)} aria-label="Close menu">
               <X className="w-6 h-6 text-charcoal" />
             </button>

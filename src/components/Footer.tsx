@@ -11,7 +11,7 @@ export const Footer = () => {
         <div>
           <div className="flex items-center gap-3 mb-4">
             <LotusIcon className="w-8 h-8" />
-            <span className="font-display text-2xl text-ivory">Chitrasutra</span>
+            <span className="font-display text-2xl text-ivory">Odisha India Craft(OIC)</span>
           </div>
           <p className="font-body text-sm leading-[1.85] text-ivory/70 mb-3">
             Authentic Pattachitra paintings handcrafted by master Chitrakara artisans of Puri, carrying centuries of devotion into your home.
@@ -75,7 +75,7 @@ export const Footer = () => {
 
       <div className="border-t border-ivory/10">
         <div className="container py-6 flex flex-col md:flex-row gap-3 items-center justify-between text-[12px] text-ivory/60 font-body">
-          <p>© 2025 Chitrasutra. All artworks are original and handcrafted.</p>
+          <p>© 2025 Odisha India Craft(OIC). All artworks are original and handcrafted.</p>
           <p className="font-display italic text-gold/80">Made with devotion in Odisha, India</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-gold">Privacy Policy</a>

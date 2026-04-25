@@ -151,7 +151,7 @@ const Heritage = () => {
             </p>
             <LotusDivider className="my-8" />
             <p className="font-body text-[16px] leading-[1.85] text-stone">
-              Chitrasutra exists to bring authentic Odisha Pattachitra into modern homes without diluting a single grain of its sacred process. Every rupee from every painting flows back to the Chitrakara families and the cultural ecosystem of Raghurajpur.
+              Odisha India Craft(OIC) exists to bring authentic Odisha Pattachitra into modern homes without diluting a single grain of its sacred process. Every rupee from every painting flows back to the Chitrakara families and the cultural ecosystem of Raghurajpur.
             </p>
           </Reveal>
         </div>
