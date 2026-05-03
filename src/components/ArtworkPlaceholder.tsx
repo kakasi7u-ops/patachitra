@@ -29,20 +29,29 @@ export const ArtworkPlaceholder = ({
   image,
   alt,
 }: ArtworkPlaceholderProps) => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    e.currentTarget.style.setProperty('--mouse-x', `${x}%`);
+    e.currentTarget.style.setProperty('--mouse-y', `${y}%`);
+  };
+
   return (
     <div
       className={cn(
-        "relative overflow-hidden artwork-frame group",
+        "relative overflow-hidden artwork-frame group cursor-glow",
         !image && `bg-gradient-to-br ${variants[variant]}`,
         className,
       )}
+      onMouseMove={handleMouseMove}
     >
       {image && (
         <img
           src={image}
           alt={alt || caption || badge || "Pattachitra artwork"}
           loading="lazy"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover image-hover-effect"
         />
       )}
       {/* Pattern overlay (only on placeholder gradient) */}
