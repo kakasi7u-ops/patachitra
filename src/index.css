@@ -134,4 +134,41 @@
     transition: gap 0.3s var(--transition-slow);
   }
   .text-link-gold:hover { gap: 0.85rem; }
+
+  /* Smooth image hover effects */
+  .image-hover-effect {
+    transition: 
+      transform 0.5s var(--transition-slow),
+      filter 0.5s var(--transition-slow),
+      opacity 0.5s var(--transition-slow);
+  }
+  
+  .image-hover-effect:hover {
+    transform: scale(1.05) rotate(0.5deg);
+    filter: brightness(1.08) saturate(1.1);
+  }
+
+  /* Cursor follow glow effect */
+  .cursor-glow {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cursor-glow::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+      hsl(var(--gold) / 0.15) 0%,
+      transparent 50%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+  }
+  
+  .cursor-glow:hover::before {
+    opacity: 1;
+  }
 }
